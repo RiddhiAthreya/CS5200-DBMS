@@ -11,6 +11,18 @@ This is an [R Markdown](http://rmarkdown.rstudio.com) Notebook. When you execute
 
 Try executing this chunk by clicking the *Run* button within the chunk or by placing your cursor inside it and pressing *Cmd+Shift+Enter*. 
 
+```{r}
+str(cars)
+```
+
+```{r}
+head(cars,4)
+tail(cars,4)
+```
+```{r}
+cars[,2]
+```
+
 ## Data Plot
 ```{r plotData}
 plot(cars)
@@ -25,5 +37,12 @@ The preview shows you a rendered HTML copy of the contents of the editor. Conseq
 ```{r analyzeDdata}
 mean(cars$speed)
 
+```
+
+```{r}
+df.txns <- read.csv("whitewines.csv")
+```
+```{r}
+head(df.txns, 3)
 ```
 
